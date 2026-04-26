@@ -1,0 +1,10 @@
+﻿<Window x:Class="LABA19MDK01.Cvadratiznaya2Window"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LABA19MDK01"
+        mc:Ignorable="d"
+        Title="Пример 2 (Квадратичная кривая Безье)" Height="442" Width="752">
+    <Path Stroke="Brown" Fill="Yellow" Data="M10,110 q0,100 100,0 t100,0 100,0" Margin="101,84,123,93" Stretch="Fill" />
+</Window>

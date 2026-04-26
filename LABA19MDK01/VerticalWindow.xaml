@@ -1,0 +1,12 @@
+﻿<Window x:Class="LABA19MDK01.VerticalWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LABA19MDK01"
+        mc:Ignorable="d"
+       Title="Пример (Вертикальный отрезок)" Height="221" Width="289">
+    <Grid>
+        <Path Stroke="Brown" Fill="Yellow" Data="M10,110 V10" Margin="50,50,0,0" />
+    </Grid>
+</Window>

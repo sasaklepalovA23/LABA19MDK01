@@ -1,0 +1,48 @@
+﻿<Window x:Class="LABA19MDK01.KaryselTovarovWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LABA19MDK01"
+        mc:Ignorable="d"
+        Title="Задание 2 (WPF-приложение «Карусель товаров»)" Height="450" Width="800"
+        Loaded="Window_Loaded">
+    <Window.Resources>
+        <PathGeometry x:Key="CarouselPath">
+            <PathFigure StartPoint="140,150" IsClosed="True">
+                <BezierSegment Point1="140,50" Point2="540,50" Point3="540,150" />
+                <QuadraticBezierSegment Point1="540,100" Point2="340,350" />
+                <QuadraticBezierSegment Point1="140,100" Point2="140,150" />
+            </PathFigure>
+        </PathGeometry>
+    </Window.Resources>
+    <Grid>
+        <Canvas x:Name="CarouselCanvas" Background="White" Width="680" Height="400">
+            <Image x:Name="Product1" Source="C:\Users\Digma\OneDrive\Pictures\RIS1.png" Width="100" Height="100" Canvas.Left="-1000" Canvas.Top="-1000">
+                <Image.RenderTransform>
+                    <ScaleTransform x:Name="Product1Scale" CenterX="50" CenterY="50" />
+                </Image.RenderTransform>
+            </Image>
+            <Image x:Name="Product2" Source="C:\Users\Digma\OneDrive\Pictures\RIS2.png" Width="80" Height="80" Canvas.Left="-1000" Canvas.Top="-1000">
+                <Image.RenderTransform>
+                    <ScaleTransform x:Name="Product2Scale" CenterX="40" CenterY="40" />
+                </Image.RenderTransform>
+            </Image>
+            <Image x:Name="Product3" Source="C:\Users\Digma\OneDrive\Pictures\RIS3.png" Width="60" Height="60" Canvas.Left="-1000" Canvas.Top="-1000">
+                <Image.RenderTransform>
+                    <ScaleTransform x:Name="Product3Scale" CenterX="30" CenterY="30" />
+                </Image.RenderTransform>
+            </Image>
+            <Image x:Name="Product4" Source="C:\Users\Digma\OneDrive\Pictures\RIS4.png" Width="120" Height="120" Canvas.Left="-1000" Canvas.Top="-1000">
+                <Image.RenderTransform>
+                    <ScaleTransform x:Name="Product4Scale" CenterX="60" CenterY="60" />
+                </Image.RenderTransform>
+            </Image>
+            <Image x:Name="Product5" Source="C:\Users\Digma\OneDrive\Pictures\RIS5.png" Width="150" Height="150" Canvas.Left="-1000" Canvas.Top="-1000">
+                <Image.RenderTransform>
+                    <ScaleTransform x:Name="Product5Scale" CenterX="75" CenterY="75" />
+                </Image.RenderTransform>
+            </Image>
+        </Canvas>
+    </Grid>
+</Window>
